@@ -26,7 +26,8 @@ export default {
 				foreground: 'hsl(var(--foreground))',
 				primary: {
 					DEFAULT: 'hsl(var(--primary))',
-					foreground: 'hsl(var(--primary-foreground))'
+					foreground: 'hsl(var(--primary-foreground))',
+					hover: 'hsl(var(--primary-hover))'
 				},
 				secondary: {
 					DEFAULT: 'hsl(var(--secondary))',
@@ -51,6 +52,19 @@ export default {
 				card: {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
+				},
+				// Tourism themed colors
+				nature: {
+					green: 'hsl(var(--nature-green))'
+				},
+				sunset: {
+					orange: 'hsl(var(--sunset-orange))'
+				},
+				ocean: {
+					blue: 'hsl(var(--ocean-blue))'
+				},
+				mountain: {
+					gray: 'hsl(var(--mountain-gray))'
 				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
