@@ -9,26 +9,26 @@ All colors MUST be HSL.
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 220 10% 20%;
+    --foreground: 131 42% 18%;  /* Verde escuro #143F1E para textos */
 
     --card: 0 0% 100%;
-    --card-foreground: 220 10% 20%;
+    --card-foreground: 131 42% 18%;  /* Verde escuro #143F1E para textos */
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 10% 20%;
+    --popover-foreground: 131 42% 18%;  /* Verde escuro #143F1E para textos */
 
-    /* Tourism brand colors - Green nature theme */
-    --primary: 142 71% 45%;
+    /* Cores oficiais da identidade visual */
+    --primary: 80 59% 50%;  /* Verde #8DC63F - botões primários */
     --primary-foreground: 0 0% 100%;
-    --primary-hover: 142 71% 40%;
+    --primary-hover: 80 59% 45%;
 
-    --secondary: 39 100% 57%;
-    --secondary-foreground: 220 10% 20%;
+    --secondary: 32 93% 54%;  /* Laranja #F7931E - destaques */
+    --secondary-foreground: 0 0% 100%;
 
     --muted: 220 15% 96%;
-    --muted-foreground: 220 10% 45%;
+    --muted-foreground: 131 42% 18%;  /* Verde escuro #143F1E - textos */
 
-    --accent: 200 95% 50%;
+    --accent: 209 100% 40%;  /* Azul #0072CE - degradês */
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
@@ -36,16 +36,16 @@ All colors MUST be HSL.
 
     --border: 220 15% 90%;
     --input: 220 15% 95%;
-    --ring: 142 71% 45%;
+    --ring: 80 59% 50%;
 
-    /* Custom tourism colors */
-    --nature-green: 142 71% 45%;
-    --sunset-orange: 39 100% 57%;
-    --ocean-blue: 200 95% 50%;
-    --mountain-gray: 220 10% 45%;
+    /* Cores oficiais da marca */
+    --brand-green: 80 59% 50%;        /* Verde #8DC63F */
+    --brand-green-dark: 131 42% 18%;  /* Verde escuro #143F1E */
+    --brand-orange: 32 93% 54%;       /* Laranja #F7931E */
+    --brand-blue: 209 100% 40%;       /* Azul #0072CE */
     
-    /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(var(--nature-green)), hsl(var(--ocean-blue)));
+    /* Gradientes com cores oficiais */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--brand-green)), hsl(var(--brand-blue)));
     --gradient-card: linear-gradient(180deg, transparent, hsl(0 0% 0% / 0.1));
 
     --radius: 0.5rem;

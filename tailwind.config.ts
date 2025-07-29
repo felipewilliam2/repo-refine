@@ -53,18 +53,12 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				// Tourism themed colors
-				nature: {
-					green: 'hsl(var(--nature-green))'
-				},
-				sunset: {
-					orange: 'hsl(var(--sunset-orange))'
-				},
-				ocean: {
-					blue: 'hsl(var(--ocean-blue))'
-				},
-				mountain: {
-					gray: 'hsl(var(--mountain-gray))'
+				// Cores oficiais da marca
+				brand: {
+					green: 'hsl(var(--brand-green))',
+					'green-dark': 'hsl(var(--brand-green-dark))',
+					orange: 'hsl(var(--brand-orange))',
+					blue: 'hsl(var(--brand-blue))'
 				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
