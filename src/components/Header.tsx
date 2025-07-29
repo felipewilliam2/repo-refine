@@ -34,7 +34,7 @@ export const Header = () => {
             <img 
               src="/lovable-uploads/6fb63111-f1f3-43ca-9e4b-44ffe5ba26b0.png" 
               alt="Anhangá Turismo" 
-              className="h-12 w-auto"
+              className="h-16 w-auto"
             />
           </div>
 
