@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Phone, Mail } from "lucide-react";
 
+
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -30,9 +31,11 @@ export const Header = () => {
         {/* Main navigation */}
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center">
-            <h1 className="text-2xl font-bold text-primary">
-              Anhangá Turismo
-            </h1>
+            <img 
+              src="/lovable-uploads/6fb63111-f1f3-43ca-9e4b-44ffe5ba26b0.png" 
+              alt="Anhangá Turismo" 
+              className="h-12 w-auto"
+            />
           </div>
 
           {/* Desktop Navigation */}
