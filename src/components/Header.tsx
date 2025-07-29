@@ -52,8 +52,10 @@ export const Header = () => {
             <a href="#contato" className="text-foreground hover:text-primary transition-colors">
               Contato
             </a>
-            <Button className="bg-primary hover:bg-primary-hover">
-              Solicitar Orçamento
+            <Button className="bg-primary hover:bg-primary-hover" asChild>
+              <a href="https://wa.me/5511528333309" target="_blank" rel="noopener noreferrer">
+                Solicitar Orçamento
+              </a>
             </Button>
           </nav>
 
@@ -104,8 +106,10 @@ export const Header = () => {
             >
               Contato
             </a>
-            <Button className="w-full bg-primary hover:bg-primary-hover mt-4">
-              Solicitar Orçamento
+            <Button className="w-full bg-primary hover:bg-primary-hover mt-4" asChild>
+              <a href="https://wa.me/5511528333309" target="_blank" rel="noopener noreferrer">
+                Solicitar Orçamento
+              </a>
             </Button>
           </nav>
         )}

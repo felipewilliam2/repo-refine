@@ -88,9 +88,11 @@ export const Hero = () => {
               </div>
             </div>
             
-            <Button className="w-full mt-6 bg-primary hover:bg-primary-hover text-lg py-6">
-              <Search className="mr-2 h-5 w-5" />
-              Buscar Viagens
+            <Button className="w-full mt-6 bg-primary hover:bg-primary-hover text-lg py-6" asChild>
+              <a href="https://wa.me/5511528333309" target="_blank" rel="noopener noreferrer">
+                <Search className="mr-2 h-5 w-5" />
+                Solicitar Orçamento
+              </a>
             </Button>
           </div>
         </div>
