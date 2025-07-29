@@ -15,15 +15,15 @@ export const Header = () => {
           <div className="flex items-center space-x-4">
             <div className="flex items-center space-x-1">
               <Phone className="h-4 w-4" />
-              <span>(11) 99999-9999</span>
+              <span>(11) 5283-3309</span>
             </div>
             <div className="flex items-center space-x-1">
               <Mail className="h-4 w-4" />
-              <span>contato@anhangaturismo.com.br</span>
+              <span>contato@anhanga.tur.br</span>
             </div>
           </div>
           <div className="text-sm">
-            Horário de atendimento: Seg-Sex 08h às 18h
+            Horário de atendimento: Seg-Sex 09h às 18h | Sáb 10h às 14h
           </div>
         </div>
 
