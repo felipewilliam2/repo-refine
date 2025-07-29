@@ -5,7 +5,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
-import { Send, MapPin, Phone, Mail, Clock } from "lucide-react";
+import { Send, Phone, Mail, Clock } from "lucide-react";
 
 export const ContactForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -141,23 +141,6 @@ export const ContactForm = () => {
 
           {/* Contact Information */}
           <div className="space-y-8">
-            <Card>
-              <CardContent className="p-6">
-                <div className="flex items-start space-x-4">
-                  <div className="bg-primary/10 p-3 rounded-lg">
-                    <MapPin className="h-6 w-6 text-primary" />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-lg">Endereço</h3>
-                    <p className="text-muted-foreground">
-                      Rua das Viagens, 123<br />
-                      Centro, São Paulo - SP<br />
-                      CEP: 01234-567
-                    </p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
 
             <Card>
               <CardContent className="p-6">
@@ -168,8 +151,8 @@ export const ContactForm = () => {
                   <div>
                     <h3 className="font-semibold text-lg">Telefone</h3>
                     <p className="text-muted-foreground">
-                      (11) 3333-4444<br />
-                      (11) 99999-9999 (WhatsApp)
+                      (11) 5283-3309<br />
+                      WhatsApp disponível
                     </p>
                   </div>
                 </div>
@@ -185,8 +168,7 @@ export const ContactForm = () => {
                   <div>
                     <h3 className="font-semibold text-lg">E-mail</h3>
                     <p className="text-muted-foreground">
-                      contato@anhangaturismo.com.br<br />
-                      vendas@anhangaturismo.com.br
+                      contato@anhanga.tur.br
                     </p>
                   </div>
                 </div>
@@ -202,8 +184,8 @@ export const ContactForm = () => {
                   <div>
                     <h3 className="font-semibold text-lg">Horário de Funcionamento</h3>
                     <p className="text-muted-foreground">
-                      Segunda a Sexta: 08h às 18h<br />
-                      Sábado: 09h às 14h<br />
+                      Segunda a Sexta: 09h às 18h<br />
+                      Sábado: 10h às 14h<br />
                       Domingo: Fechado
                     </p>
                   </div>
